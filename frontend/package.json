@@ -1,0 +1,39 @@
+{
+  "name": "shift-scheduling-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "deploy": "gcloud run deploy frontend --source ."
+  },
+  "dependencies": {
+    "@headlessui/react": "^2.2.0",
+    "@heroicons/react": "^2.2.0",
+    "@hookform/resolvers": "^3.10.0",
+    "@types/node": "^20.14.15",
+    "@types/react": "^18.3.17",
+    "@types/react-beautiful-dnd": "^13.1.8",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.20",
+    "axios": "^1.7.9",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "postcss": "^8.5.1",
+    "react": "^18.2.0",
+    "react-beautiful-dnd": "^13.1.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.54.2",
+    "react-hot-toast": "^2.4.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.5.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "next": "^14.2.32",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.32"
+  }
+}
